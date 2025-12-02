@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PontosDeColeta", "PontosDeColeta.csproj", "{E8E04281-9210-44C4-98F9-C2A8D52EE101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PontosDeColeta.Tests", "..\PontosDeColeta.Tests\PontosDeColeta.Tests.csproj", "{A2B1E424-C0BF-4132-ADA2-A501695812F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8E04281-9210-44C4-98F9-C2A8D52EE101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8E04281-9210-44C4-98F9-C2A8D52EE101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8E04281-9210-44C4-98F9-C2A8D52EE101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8E04281-9210-44C4-98F9-C2A8D52EE101}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2B1E424-C0BF-4132-ADA2-A501695812F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2B1E424-C0BF-4132-ADA2-A501695812F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2B1E424-C0BF-4132-ADA2-A501695812F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2B1E424-C0BF-4132-ADA2-A501695812F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C99CCCD2-F0A4-4F64-8ED0-AA234CDF2148}
+	EndGlobalSection
+EndGlobal
