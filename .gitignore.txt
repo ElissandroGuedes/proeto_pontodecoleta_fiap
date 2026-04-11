@@ -1,4 +1,5 @@
-bin/
-obj/
-[Log]/
-TestResults/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
