@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PontosDeColeta")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3721fde06d2718f01482329cb7837735f2bffb28")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+594e635d4e4c1e9704def013641ef77a8269c22f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PontosDeColeta")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PontosDeColeta")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
