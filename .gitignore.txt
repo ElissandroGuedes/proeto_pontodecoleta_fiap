@@ -1,5 +1,4 @@
-[Bb]in/
-[Oo]bj/
-*.user
-*.suo
+bin/
+obj/
+TestResults/
 .vs/
