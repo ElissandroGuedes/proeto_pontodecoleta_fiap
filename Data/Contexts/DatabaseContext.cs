@@ -21,7 +21,7 @@ namespace PontosDeColeta.Data.Contexts
             modelBuilder.Entity<PontoColeta>(
                 entity =>
                 {
-                entity.ToTable("PONTO_COLETA");
+                entity.ToTable("PONTO_COLETA", "SYS");
                 entity.Property(e => e.Id).HasColumnName("ID");
                 entity.HasKey(e => e.Id);
                 entity.Property(e => e.Nome).HasColumnName("NOME").IsRequired().HasMaxLength(120);
@@ -40,7 +40,7 @@ namespace PontosDeColeta.Data.Contexts
             modelBuilder.Entity<Usuario>(
                 entity =>
                 {
-                    entity.ToTable("USUARIO");
+                    entity.ToTable("USUARIO", "SYS");
                     entity.Property(e => e.Id).HasColumnName("ID");
                     entity.HasKey(e => e.Id);
                     entity.Property(e => e.Nome).HasColumnName("NOME").IsRequired().HasMaxLength(120);

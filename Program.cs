@@ -54,6 +54,22 @@ builder.Services.AddAuthentication(options =>
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    var services = scope.ServiceProvider;
+    try
+    {
+        var context = services.GetRequiredService<DatabaseContext>();
+        // Cria o schema se ele não existir no Oracle XE do Docker
+        context.Database.EnsureCreated();
+        Console.WriteLine("SUCESSO: Tabelas do Oracle verificadas/criadas.");
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"AVISO: Erro ao criar tabelas: {ex.Message}");
+    }
+}
+
 
 
 

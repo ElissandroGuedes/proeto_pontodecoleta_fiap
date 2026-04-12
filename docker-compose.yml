@@ -4,10 +4,10 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    extra_hosts:
+      - "oracle.fiap.com.br:host-gateway"
     ports:
       - "5000:8080" # Acessível em seu navegador via http://localhost:5000
-    depends_on:
-      - db-oracle
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
       - ConnectionStrings__DatabaseConnection=Data Source=(DESCRIPTION = (ADDRESS_LIST = (ADDRESS = (PROTOCOL = TCP)(HOST = db-oracle)(PORT = 1521)))(CONNECT_DATA = (SID = XE)));User Id=system;Password=YourPassword123;
@@ -21,6 +21,7 @@ services:
       - ORACLE_PASSWORD=YourPassword123
     volumes:
       - oracle_data:/opt/oracle/oradata
+      - ./init-db:/container-entrypoint-initdb.d
 
 volumes:
   oracle_data:
